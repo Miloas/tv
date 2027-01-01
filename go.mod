@@ -1,6 +1,6 @@
 module tv
 
-go 1.20
+go 1.25.0
 
 replace github.com/Miloas/tv/lib => ./lib
 
@@ -20,5 +20,5 @@ require (
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	golang.org/x/sys v0.6.0 // indirect
 	golang.org/x/term v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
